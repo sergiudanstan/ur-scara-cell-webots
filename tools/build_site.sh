@@ -26,7 +26,8 @@ python3 - "$ROOT/site/cell.html" <<'PY2'
 import re, sys
 p = sys.argv[1]
 s = open(p, encoding="utf-8").read()
-desc = ("<p><strong>UR5e + Epson SCARA T6 kitting cell</strong> (Webots R2025a), one full cycle: eight trays, "
+desc = ("<p><strong>Educational simulation replay only. No real robot or PLC is connected. The modeled guard and scanner behavior is not a certified safety system or commissioning guidance.</strong><br><br>"
+        "<strong>UR5e + Epson SCARA T6 kitting cell</strong> (Webots R2025a), one full cycle: eight trays, "
         "the outfeed cart trip, and an operator walking into the scanner fields.<br><br>"
         "Infeed conveyor &rarr; Epson T6-602S places 6 parts per tray &rarr; UR5e swaps the full tray "
         "for an empty one from the magazine &rarr; full cart (2&times;2&times;2 trays) leaves through the "
