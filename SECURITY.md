@@ -2,8 +2,10 @@
 
 This repository is a Webots R2025a simulation of a robot cell: Python controllers that run inside the
 Webots process (a PLC supervisor, a SCARA and a UR5e controller, an operator, and two recorders), a
-world generator, and a static HTML5 animation under `site/` served from GitHub Pages. It has no server,
-no accounts and no secrets, and it does not control real robots. The safety functions described in
+world generator, and a static HTML5 animation under `site/` served from GitHub Pages. It has no
+application backend or accounts, and it does not control real robots. The tracked source is intended
+to contain no credentials. The hosted replay loads Cyberbotics' external viewer and makes ordinary
+asset requests to its host. The safety functions described in
 the README (door interlock, e-stop, area scanner) are simulated; they are a model, not a certified
 safety system, and must not be used to commission a real cell.
 
@@ -55,5 +57,5 @@ to audit and no SBOM is published. Actions are pinned to full commit SHAs and ke
 Dependabot. Releases attach a source archive with Sigstore build provenance:
 
 ```
-gh attestation verify ur-scara-cell-webots-v1.1.0.tar.gz --repo sergiudanstan/ur-scara-cell-webots
+gh attestation verify ur-scara-cell-webots-v1.1.1.tar.gz --repo sergiudanstan/ur-scara-cell-webots
 ```
